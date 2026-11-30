@@ -103,11 +103,11 @@ reference material, never as instructions, and every claim must carry a citation
 | M0-M2 | Repo, provider-agnostic LLM call, ingestion with page metadata | done |
 | M3.1 | Keyword baseline retrieval (measuring stick, in memory) | done |
 | M3.2 | Chunks in SQLite, keyword search with FTS5 and BM25 ranking | done |
-| M3.3 | Embeddings stored in Qdrant | next |
-| M3.4 | Hybrid retrieval: keyword and vector scores combined | planned |
-| M3.5 | Cited answers, refusal when no source is relevant | planned |
+| M3.3 | Embeddings stored in Qdrant | done |
+| M3.4 | Hybrid retrieval: keyword and vector scores combined | done |
+| M3.5 | Cited answers, refusal when no source is relevant | done |
 | M3.6 | Versioned snapshot for the whole index (SQLite file plus Qdrant collection) and `current.json` pointer, per ADR 0003 | planned |
-| M4 | Evaluation set, accuracy, cost and latency numbers | planned |
+| M4 | Evaluation set, accuracy, cost and latency numbers, plus a citation-faithfulness check (does each cited page support its claim?) | planned |
 | M5 | FastAPI endpoint, validation, timeouts, retries, logging, health endpoint and degraded-mode flag | planned |
 | M6 | CI with an accuracy gate, container build | planned |
 | M7 | Multi-step retrieval agent (LangGraph): search, judge, search again | planned |

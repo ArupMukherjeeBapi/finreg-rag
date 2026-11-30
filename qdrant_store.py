@@ -44,7 +44,7 @@ def upload(chunks_path: Path = CHUNKS_PATH) -> int:
 def search(question: str, top_k: int = 3) -> list[dict]:
     vector = embed_texts([question])[0]
     hits = client.query_points(collection_name=COLLECTION, query=vector, limit=top_k).points
-    return [{"score": h.score, "page": h.payload["page"], "text": h.payload["text"]} for h in hits]
+    return [{"id": h.id, "score": h.score, "page": h.payload["page"], "text": h.payload["text"]} for h in hits]
 
 
 if __name__ == "__main__":

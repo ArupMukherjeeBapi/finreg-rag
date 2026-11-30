@@ -17,5 +17,13 @@ def ask_llm(prompt: str) -> str:
     return response.choices[0].message.content
 
 
+EMBED_MODEL = "mistral-embed"
+
+
+def embed_texts(texts: list[str]) -> list[list[float]]:
+    response = client.embeddings.create(model=EMBED_MODEL, inputs=texts)
+    return [item.embedding for item in response.data]
+
+
 if __name__ == "__main__":
     print(ask_llm("Reply with exactly: hello from finreg-rag"))

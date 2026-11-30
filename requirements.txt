@@ -1,3 +1,4 @@
 mistralai
 python-dotenv
 pypdf
+qdrant-client
